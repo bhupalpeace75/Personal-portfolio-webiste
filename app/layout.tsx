@@ -3,6 +3,7 @@ import Header from "@/components/Header";
 import { Footer } from "@/components/Site";
 import ContentMotion from "@/components/ContentMotion";
 import MetaPixel from "@/components/MetaPixel";
+import Analytics from "@/components/Analytics";
 import { business, siteUrl } from "@/lib/business";
 import "./globals.css";
 export const metadata: Metadata = {
@@ -26,6 +27,7 @@ export default function Layout({ children }: { children: React.ReactNode }) {
     <html lang="en">
       <body>
         <MetaPixel />
+        <Analytics />
         <a className="skip-link" href="#main">
           Skip to content
         </a>

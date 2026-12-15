@@ -1,6 +1,12 @@
 # Digital Bhupendra portfolio
 
-A complete Next.js 16 / TypeScript website for Bhupendra Shrestha, with responsive CSS, reusable layouts, eight service pages, Markdown articles, and a server-side consultation inquiry endpoint. Meta Pixel is installed with pixel ID `1043956948104510` and tracks initial page loads plus client-side page navigation. System fonts avoid external font requests; abstract graphics are original CSS and SVG assets.
+A complete Next.js 16 / TypeScript website for Bhupendra Shrestha, with responsive CSS, reusable layouts, eight service pages, Markdown articles, and a server-side consultation inquiry endpoint. Meta Pixel is installed with pixel ID `1043956948104510`, and GA4 is installed with measurement ID `G-M5M2Z2SYR4`; both track initial page loads plus client-side page navigation. The supplied Google Tag Manager container `GTM-M3HMCDZQ` also loads once after interaction. System fonts avoid external font requests; abstract graphics are original CSS and SVG assets.
+
+## Google Analytics and Google Tag
+
+The shared `app/layout.tsx` renders `components/Analytics.tsx` on every route. It loads the Google Tag Manager container after the page becomes interactive and initializes GA4 with `G-M5M2Z2SYR4` using `send_page_view: false`; the component then sends one explicit `page_view` for the initial visit and one for each client-side route change. This prevents duplicate GA4 page views from the direct configuration. Do not add another GA4 configuration tag inside `GTM-M3HMCDZQ` unless you remove the direct GA4 configuration, or the same visit may be counted twice.
+
+The website does not currently include a consent banner or regional consent-management platform. Before advertising to visitors in a jurisdiction requiring consent for analytics or marketing cookies, add a consent interface and call Google's Consent Mode update only after the visitor's choice. Review the site's privacy notice and Meta Pixel disclosure with your applicable requirements; the supplied IDs alone do not establish legal compliance.
 
 ## Run locally
 
