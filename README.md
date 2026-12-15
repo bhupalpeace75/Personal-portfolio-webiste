@@ -73,7 +73,7 @@ If you change `business.email` in `lib/business.ts`, the submission recipient ch
 Official references: [AJAX submission](https://formsubmit.co/ajax-documentation), [field options and data retention](https://formsubmit.co/documentation), [privacy policy](https://formsubmit.co/privacy.pdf).
 ## Deploy
 
-This project needs a Node-capable Next.js host because the inquiry endpoint performs server-side validation. It is not a static export. The current live site is https://cafe.bhupendrashrestha.com.np.
+This project needs a Node-capable Next.js host because the inquiry endpoint performs server-side validation. It is not a static export. The primary public site is https://www.bhupendrashrestha.com.np; `cafe.bhupendrashrestha.com.np` may remain as an alternate alias if it is configured in your hosting dashboard.
 
 For Vercel or another Next.js host, import the source repository, choose the Next.js preset, and set the environment variables above in the host dashboard. Use `npm ci` and `npm run build`; for a self-hosted Node server use `npm start` behind an HTTPS reverse proxy. The server must receive the original `Host` header. `NEXT_PUBLIC_SITE_URL` must match the origin visitors use, including `www` if applicable; redirect alternate hostnames to that origin. Keep secrets out of Git and rebuild when public variables change.
 
@@ -81,7 +81,7 @@ Configure your domain and HTTPS, confirm FormSubmit delivery from the deployed s
 
 ## Exact launch checklist
 
-- Provide the final domain / `NEXT_PUBLIC_SITE_URL`.
+- Set the hosting variable `NEXT_PUBLIC_SITE_URL` to `https://www.bhupendrashrestha.com.np` and make that the canonical public domain.
 - Supply a booking URL if you want direct scheduling; the inquiry fallback is already implemented.
 - Confirm a FormSubmit test inquiry reaches bhupendrastha2024@gmail.com using the on-page submission flow.
 - Replace or remove the three About placeholders; approve the proposed services and scopes.

@@ -22,7 +22,7 @@
 ## Remaining limits
 
 - Inbox delivery was confirmed by the owner; the assistant does not have direct access to the Gmail inbox.
-- The site is deployed at `https://cafe.bhupendrashrestha.com.np`. The owner confirmed inbox receipt for the new background submission flow. A booking URL and social URLs remain optional configuration.
+- The primary domain is `https://www.bhupendrashrestha.com.np`; the owner previously confirmed inbox receipt for the background submission flow on the cafe alias. A booking URL and social URLs remain optional configuration.
 - A full screen-reader audit or WCAG certification has not been performed.
 
 Earlier screenshots are in `verification/`. The current endpoint has no simulated delivery mode.

@@ -19,4 +19,7 @@ export const business = {
 export const consultationMessage =
   "During your free consultation, I’ll analyze your business and create a customized digital marketing plan that you can start implementing immediately.";
 export const bookingHref = business.bookingUrl || "/contact#consultation";
-export const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "";
+// The primary public domain. Set NEXT_PUBLIC_SITE_URL in the hosting dashboard
+// to the exact hostname you want to publish (including www if used).
+export const siteUrl =
+  process.env.NEXT_PUBLIC_SITE_URL || "https://www.bhupendrashrestha.com.np";
