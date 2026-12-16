@@ -6,7 +6,7 @@ import { getPosts } from "@/lib/posts";
 import { ArticleCards } from "@/components/Blog";
 import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata(
-  "Digital Marketing Expert in Nepal",
+  "Digital Marketing Expert in Nepal | Digital Bhupendra",
   "Digital Bhupendra helps small and medium businesses across Nepal grow with practical AI-powered digital marketing, qualified leads, sales, and follow-up.",
   "/",
 );
