@@ -8,6 +8,10 @@ The shared `app/layout.tsx` renders `components/Analytics.tsx` on every route. I
 
 The website does not currently include a consent banner or regional consent-management platform. Before advertising to visitors in a jurisdiction requiring consent for analytics or marketing cookies, add a consent interface and call Google's Consent Mode update only after the visitor's choice. Review the site's privacy notice and Meta Pixel disclosure with your applicable requirements; the supplied IDs alone do not establish legal compliance.
 
+## Robots and sitemap
+
+`app/robots.ts` generates `/robots.txt` using `https://www.bhupendrashrestha.com.np` as the sitemap origin. Googlebot and other crawlers may access `/`, services, published blog articles, images, styles, scripts, and other public resources. `/api/` is blocked because it is an internal server endpoint, `/admin/` is reserved for any future private administration area, and `/preview.html` is blocked because it is a local all-pages review tool. The rules do not block `/_next/` or other assets required to render the site. Draft and review blog posts remain excluded by their page metadata and sitemap status.
+
 ## Run locally
 
 Use Node.js 22.9 or newer (Node 24 recommended).
