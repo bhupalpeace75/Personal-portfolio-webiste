@@ -6,8 +6,8 @@ import { getPosts } from "@/lib/posts";
 import { ArticleCards } from "@/components/Blog";
 import { pageMetadata } from "@/lib/metadata";
 export const metadata = pageMetadata(
-  "AI Marketing Expert",
-  "Practical AI-powered digital marketing for small and medium businesses. Attract relevant customers, improve follow-up, and grow with a clear plan.",
+  "Digital Marketing Expert in Nepal",
+  "Digital Bhupendra helps small and medium businesses across Nepal grow with practical AI-powered digital marketing, qualified leads, sales, and follow-up.",
   "/",
 );
 export default function Home() {
