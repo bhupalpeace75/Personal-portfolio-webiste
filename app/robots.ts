@@ -17,6 +17,8 @@ export default function robots(): MetadataRoute.Robots {
         disallow: ["/api/", "/admin/", "/preview.html"],
       },
     ],
-    ...(siteUrl ? { sitemap: siteUrl + "/sitemap.xml" } : {}),
+    ...(siteUrl
+      ? { sitemap: siteUrl.replace(/\/$/, "") + "/sitemap.xml" }
+      : {}),
   };
 }
